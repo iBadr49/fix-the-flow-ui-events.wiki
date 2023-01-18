@@ -7,7 +7,7 @@ Voordat wij de opdracht kregen hadden een les en goede voorbeeld gekregen over A
 <img src="https://user-images.githubusercontent.com/112857932/213150930-92683828-cde0-47d6-8a3b-103f437ee644.jpg" width="25%">
 <img src="https://user-images.githubusercontent.com/112857932/213150983-0594ed87-43c3-4461-84e4-a6e6ee008cd5.jpg" width="45%">
 <br>
-<img src="https://user-images.githubusercontent.com/112857932/213151004-71384002-f50f-4845-9e37-cd8bd90bea44.jpg" width="45%">
+<img src="https://user-images.githubusercontent.com/112857932/213151004-71384002-f50f-4845-9e37-cd8bd90bea44.jpg" width="50%">
 
 
 ## Ontwerpen
