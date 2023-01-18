@@ -2,7 +2,13 @@
 ## Analyse
 Voordat wij de opdracht kregen hadden een les en goede voorbeeld gekregen over Animaties, ik begon met schetsen daarna probeerde ik mijn schetsen te coderen sommige schetsen kon ik helaas niet implementeren. <br>
 
-Mijn Schetsen:
+### Mijn Schetsen:
+
+<img src="https://user-images.githubusercontent.com/112857932/213150930-92683828-cde0-47d6-8a3b-103f437ee644.jpg" width="25%">
+<img src="https://user-images.githubusercontent.com/112857932/213150983-0594ed87-43c3-4461-84e4-a6e6ee008cd5.jpg" width="45%">
+<br>
+<img src="https://user-images.githubusercontent.com/112857932/213151004-71384002-f50f-4845-9e37-cd8bd90bea44.jpg" width="45%">
+
 
 ## Ontwerpen
 Ik heb ook online gekeken naar animaties die gemaakt kunnen worden. Ik heb eentje of twee gebruikt maar die andere heb ik zelf gemaakt door random wat code te typen.
